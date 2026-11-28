@@ -363,7 +363,7 @@ def map_layer(t):
         n = int(1 + 11 * ease_out(prog(t, wt("e19", "copied", -0.1), wt("e19", "year", 0.3))))
         for m in range(n):
             o.append(K.g(1200 + (m % 4) * 170, 200 + (m // 4) * 90, 0.8, K.MUSKET, -8))
-        o.append(tag(1460, 520, "copied in < 1 year", prog(t, wt("e19", "year", -0.2), wt("e19", "year", 0.1)), "#fff6e0", "#3b2a1a", 42))
+        o.append(tag(1460, 520, "copied in &lt; 1 year", prog(t, wt("e19", "year", -0.2), wt("e19", "year", 0.1)), "#fff6e0", "#3b2a1a", 42))
     # e20–e22: ba người thống nhất, Sekigahara, Edo
     o.append(medallions(t))
     a = window(t, T("e22") + 0.2, T("e23"))
@@ -545,7 +545,7 @@ def globe_layer(t, which, idx):
     elif t >= T("e39") - 0.3:
         k = prog(t, T("e41") - 0.2, T("e41") + 0.3)
         if k > 0:
-            o.append(big(960, 200, "THE ENTIRE HISTORY OF JAPAN", 84, YEL, BRN, 16, k, -3))
+            o.append(big(900, 220, "THE ENTIRE HISTORY OF JAPAN", 72, YEL, BRN, 14, k, -3))
             o.append(tag(960, 330, "Which era next? Comment below!", prog(t, wt("e41", "Which", -0.1), wt("e41", "Which", 0.2)), JP_COL, "#ffffff", 46, 0))
         k = prog(t, wt("e41", "This is", -0.2), wt("e41", "This is", 0.2))
         if k > 0:
