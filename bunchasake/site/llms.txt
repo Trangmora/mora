@@ -34,6 +34,7 @@ Bunchasake runs on its own system: social media posts every day across several p
 - [AI automation for restaurants](https://bunchasake.com/social-media-automation-for-restaurants/): Social media automation for restaurants: an AI assistant, a 30-day calendar, drafts you approve, scheduled posts and inbox replies. Your team runs it.
 
 ## Guides
+- [Nutella Unica: when an algorithm designed 7 million jars and no two were alike](https://bunchasake.com/blog/nutella-brand-story/): In 2017 Nutella used an algorithm to design 7 million different jar labels in Italy, and they sold out in about a month. Mass personalisation and its lessons.
 - [Coca-Cola and AI: one time fans loved it, one time fans pushed back](https://bunchasake.com/blog/coca-cola-brand-story/): How Coca-Cola uses generative AI: the 2023 Create Real Magic platform for fan creations, the criticised 2024 AI holiday ad, and the lessons for growing brands.
 - [Sephora: letting customers try lipstick on camera before they walk into a store](https://bunchasake.com/blog/sephora-brand-story/): How Sephora uses AI and AR: Virtual Artist camera try-on since 2016, a colour-matching chatbot on Messenger, Color IQ skin matching, and lessons for beauty chains.
 - [Starbucks and AI: machines handle the routine, people look after customers](https://bunchasake.com/blog/starbucks-brand-story/): How Starbucks uses AI: the Deep Brew platform since 2019, the Green Dot Assist helper for baristas in 2025, and lessons on AI in marketing for growing chains.

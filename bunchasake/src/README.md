@@ -31,3 +31,5 @@ Nếu có cảnh báo (liên kết hỏng, tiêu đề quá dài…) lệnh sẽ
 2. Chạy lệnh dựng, kiểm tra không có cảnh báo, rồi commit và push. Sitemap tự cập nhật.
 3. Kiểm tra: `python3 src/check.py` (PROBLEMS: 0) và `node src/tall.js` (problems: 0; cần `cd site && python3 -m http.server 8765`).
 4. Sau khi push: `bash src/cfst.sh` xem Cloudflare deploy xong chưa, rồi `bash src/indexnow.sh` để báo các công cụ tìm kiếm những URL vừa đổi.
+
+Ảnh blog: `python3 src/getimg.py <key> <unsplash_photo_id>` tải ảnh 1600x900 và 480x300 và ghi công vào content/blog-images.json.
