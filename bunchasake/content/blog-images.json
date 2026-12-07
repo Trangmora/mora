@@ -579,5 +579,26 @@
   "photo": "https://unsplash.com/photos/burger-with-fries-8l8Yl2ruUsg?utm_source=bunchasake&utm_medium=referral",
   "id": "8l8Yl2ruUsg",
   "alt": "Burger with fries"
+ },
+ "learn-italian-books-brand-story": {
+  "user": "Mattia Poli",
+  "link": "https://unsplash.com/@mattia_poli_04",
+  "photo": "https://unsplash.com/photos/text-CQh_47gugx8?utm_source=bunchasake&utm_medium=referral",
+  "id": "CQh_47gugx8",
+  "alt": "Text"
+ },
+ "marketing-for-language-teachers-with-ai": {
+  "user": "blue sky",
+  "link": "https://unsplash.com/@bluext",
+  "photo": "https://unsplash.com/photos/a-young-woman-writes-on-a-whiteboard-5SHYEe7ndlQ?utm_source=bunchasake&utm_medium=referral",
+  "id": "5SHYEe7ndlQ",
+  "alt": "A young woman writes on a whiteboard"
+ },
+ "doing-business-in-italy-language": {
+  "user": "Gabriella Clare Marino",
+  "link": "https://unsplash.com/@gabiontheroad",
+  "photo": "https://unsplash.com/photos/brown-and-white-concrete-building-IRqjAsYU0B4?utm_source=bunchasake&utm_medium=referral",
+  "id": "IRqjAsYU0B4",
+  "alt": "Brown and white concrete building"
  }
 }
