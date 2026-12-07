@@ -572,5 +572,12 @@
   "photo": "https://unsplash.com/photos/two-pieces-of-bread-with-chocolate-spread-on-them-yJDzNQcCTAY?utm_source=bunchasake&utm_medium=referral",
   "id": "yJDzNQcCTAY",
   "alt": "Two pieces of bread with chocolate spread on them"
+ },
+ "mcdonalds-brand-story": {
+  "user": "Jonathan Borba",
+  "link": "https://unsplash.com/@jonathanborba",
+  "photo": "https://unsplash.com/photos/burger-with-fries-8l8Yl2ruUsg?utm_source=bunchasake&utm_medium=referral",
+  "id": "8l8Yl2ruUsg",
+  "alt": "Burger with fries"
  }
 }

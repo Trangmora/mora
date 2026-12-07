@@ -34,6 +34,7 @@ Bunchasake runs on its own system: social media posts every day across several p
 - [AI automation for restaurants](https://bunchasake.com/social-media-automation-for-restaurants/): Social media automation for restaurants: an AI assistant, a 30-day calendar, drafts you approve, scheduled posts and inbox replies. Your team runs it.
 
 ## Guides
+- [McDonald's: when the drive-thru menu changes for hot days and cold days](https://bunchasake.com/blog/mcdonalds-brand-story/): In 2019 McDonald's bought Dynamic Yield so drive-thru menus could change with the weather, time of day and trending items. The story and the lessons for restaurants.
 - [Nutella Unica: when an algorithm designed 7 million jars and no two were alike](https://bunchasake.com/blog/nutella-brand-story/): In 2017 Nutella used an algorithm to design 7 million different jar labels in Italy, and they sold out in about a month. Mass personalisation and its lessons.
 - [Coca-Cola and AI: one time fans loved it, one time fans pushed back](https://bunchasake.com/blog/coca-cola-brand-story/): How Coca-Cola uses generative AI: the 2023 Create Real Magic platform for fan creations, the criticised 2024 AI holiday ad, and the lessons for growing brands.
 - [Sephora: letting customers try lipstick on camera before they walk into a store](https://bunchasake.com/blog/sephora-brand-story/): How Sephora uses AI and AR: Virtual Artist camera try-on since 2016, a colour-matching chatbot on Messenger, Color IQ skin matching, and lessons for beauty chains.
