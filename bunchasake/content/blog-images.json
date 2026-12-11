@@ -607,5 +607,12 @@
   "photo": "https://unsplash.com/photos/flatlay-photography-of-wireless-headphones-PDX_a_82obo?utm_source=bunchasake&utm_medium=referral",
   "id": "PDX_a_82obo",
   "alt": "Flatlay photography of wireless headphones"
+ },
+ "ikea-brand-story": {
+  "user": "Clay Banks",
+  "link": "https://unsplash.com/@claybanks",
+  "photo": "https://unsplash.com/photos/a-cozy-living-room-with-a-sofa-and-armchair-KL_xnnjbRgs?utm_source=bunchasake&utm_medium=referral",
+  "id": "KL_xnnjbRgs",
+  "alt": "A cozy living room with a sofa and armchair"
  }
 }
