@@ -614,5 +614,12 @@
   "photo": "https://unsplash.com/photos/a-cozy-living-room-with-a-sofa-and-armchair-KL_xnnjbRgs?utm_source=bunchasake&utm_medium=referral",
   "id": "KL_xnnjbRgs",
   "alt": "A cozy living room with a sofa and armchair"
+ },
+ "burger-king-brand-story": {
+  "user": "Etienne Girardet",
+  "link": "https://unsplash.com/@etiennegirardet",
+  "photo": "https://unsplash.com/photos/a-close-up-of-a-map-on-a-table-AJZQgfUdPz0?utm_source=bunchasake&utm_medium=referral",
+  "id": "AJZQgfUdPz0",
+  "alt": "A close up of a map on a table"
  }
 }
