@@ -621,5 +621,12 @@
   "photo": "https://unsplash.com/photos/a-close-up-of-a-map-on-a-table-AJZQgfUdPz0?utm_source=bunchasake&utm_medium=referral",
   "id": "AJZQgfUdPz0",
   "alt": "A close up of a map on a table"
+ },
+ "cadbury-brand-story": {
+  "user": "Jez Timms",
+  "link": "https://unsplash.com/@jeztimms",
+  "photo": "https://unsplash.com/photos/assorted-color-string-lights-turned-on-iRj4ZDsPZ20?utm_source=bunchasake&utm_medium=referral",
+  "id": "iRj4ZDsPZ20",
+  "alt": "Assorted-color string lights turned on"
  }
 }
