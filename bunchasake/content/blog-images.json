@@ -635,5 +635,12 @@
   "photo": "https://unsplash.com/photos/five-assorted-color-lipsticks-mzstXkKH8DI?utm_source=bunchasake&utm_medium=referral",
   "id": "mzstXkKH8DI",
   "alt": "Five assorted-color lipsticks"
+ },
+ "chipotle-brand-story": {
+  "user": "AnaCristina Smith",
+  "link": "https://unsplash.com/@anacristinacanana",
+  "photo": "https://unsplash.com/photos/a-plate-of-chicken-black-beans-corn-and-salsa-cIXQYJ8V0Gw?utm_source=bunchasake&utm_medium=referral",
+  "id": "cIXQYJ8V0Gw",
+  "alt": "A plate of chicken, black beans, corn, and salsa"
  }
 }
