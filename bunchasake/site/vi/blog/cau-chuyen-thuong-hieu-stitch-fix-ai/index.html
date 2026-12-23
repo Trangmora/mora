@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Câu chuyện Stitch Fix: thuật toán, stylist và AI viết nội dung</title>
+<meta name="description" content="Stitch Fix xây thương hiệu thời trang bằng thuật toán kết hợp stylist, rồi dùng AI tạo sinh viết mô tả sản phẩm có chuyên gia duyệt. Bài học cho thương hiệu nhỏ.">
+<link rel="canonical" href="https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/">
+<link rel="alternate" hreflang="en" href="https://bunchasake.com/blog/stitch-fix-brand-story/">
+<link rel="alternate" hreflang="vi" href="https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/">
+<link rel="alternate" hreflang="x-default" href="https://bunchasake.com/blog/stitch-fix-brand-story/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Bunchasake">
+<meta property="og:title" content="Câu chuyện Stitch Fix: thuật toán, stylist và AI viết nội dung">
+<meta property="og:description" content="Stitch Fix xây thương hiệu thời trang bằng thuật toán kết hợp stylist, rồi dùng AI tạo sinh viết mô tả sản phẩm có chuyên gia duyệt. Bài học cho thương hiệu nhỏ.">
+<meta property="og:url" content="https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/">
+<meta property="og:image" content="https://bunchasake.com/img/blog/stitch-fix-brand-story.jpg">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#161615">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&display=swap">
+<link rel="stylesheet" href="/assets/lp.css?v=b31fcd7e">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định","description":"Stitch Fix xây thương hiệu thời trang bằng thuật toán kết hợp stylist, rồi dùng AI tạo sinh viết mô tả sản phẩm có chuyên gia duyệt. Bài học cho thương hiệu nhỏ.","inLanguage":"vi","datePublished":"2026-12-23","dateModified":"2026-12-23","mainEntityOfPage":"https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/","image":"https://bunchasake.com/img/blog/stitch-fix-brand-story.jpg","author":{"@type":"Organization","name":"Bunchasake","url":"https://bunchasake.com/"},"publisher":{"@type":"Organization","@id":"https://bunchasake.com/#org","name":"Bunchasake","url":"https://bunchasake.com/","logo":"https://bunchasake.com/apple-touch-icon.png","image":"https://bunchasake.com/og.png","email":"hello@bunchasake.com","sameAs":["https://www.facebook.com/bunchasake/","https://www.instagram.com/buncha_sake/","https://www.threads.com/@buncha_sake","https://www.linkedin.com/in/morapost/"],"slogan":"You run the business. We run your marketing.","description":"Bunchasake builds AI automation systems for marketing: social media content created and posted, an AI chatbot for customer messages on Facebook, Instagram and other platforms, customer care and brand community. A team working between Vietnam and Italy, in Vietnamese and English. The client's team just approves.","knowsLanguage":["vi","en"],"areaServed":["Vietnam","Italy","Worldwide (online)"],"parentOrganization":{"@type":"Organization","name":"Impact Investments S.R.L.","vatID":"IT01331310324","address":{"@type":"PostalAddress","streetAddress":"Via Guido Zanetti 1","postalCode":"34133","addressLocality":"Trieste","addressRegion":"TS","addressCountry":"IT"}},"knowsAbout":["AI marketing automation","Social media automation","AI chatbots for customer messages","Claude AI agents for marketing","Generative engine optimization (GEO)","Search engine optimization (SEO)","Bilingual Vietnamese and English content","Brand strategy"]},"keywords":"AI trong marketing thời trang câu chuyện Stitch Fix","wordCount":781}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Trang chủ","item":"https://bunchasake.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://bunchasake.com/vi/blog/"},{"@type":"ListItem","position":3,"name":"Câu chuyện thương hiệu","item":"https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu/"},{"@type":"ListItem","position":4,"name":"Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định","item":"https://bunchasake.com/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Stitch Fix dùng AI như thế nào?","acceptedAnswer":{"@type":"Answer","text":"Thuật toán xếp hạng những món mỗi khách có khả năng thích, stylist thật chọn cuối cùng, và AI tạo sinh soạn mô tả sản phẩm để chuyên gia duyệt. Năm 2025 công ty công bố trợ lý trò chuyện Style Assistant."}},{"@type":"Question","name":"\"Expert-in-the-loop\" nghĩa là gì?","acceptedAnswer":{"@type":"Answer","text":"AI soạn bản nháp với số lượng lớn, người có chuyên môn như copywriter duyệt và phê duyệt trước khi dùng, nên chất lượng và độ chính xác vẫn nằm trong tay con người."}},{"@type":"Question","name":"Thương hiệu thời trang nhỏ có làm theo cách này được không?","acceptedAnswer":{"@type":"Answer","text":"Được. AI có thể soạn bài đăng và caption sản phẩm đúng giọng thương hiệu từ bài mẫu của bạn, bạn duyệt từng bài và tự giữ phần trả lời cá nhân với khách."}}]}</script>
+</head>
+<body class="blog">
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<header class="nav" id="nav">
+  <a class="logo" href="/"><span class="dot" aria-hidden="true"></span><span><span class="lr">Buncha</span>sake</span></a>
+  <ul class="cap"><li><a href="/vi/blog/ai-automation/">AI Automation</a></li><li><a href="/vi/blog/" aria-current="page">Blog</a></li></ul>
+  <div class="nav-r"><div class="lang" role="group" aria-label="Language"><a href="/blog/stitch-fix-brand-story/" hreflang="en" lang="en">EN</a><a href="/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/" hreflang="vi" lang="vi" aria-current="true">VI</a></div><a class="pill" href="#contact">Gửi email <span aria-hidden="true">↓</span></a></div>
+</header>
+<nav class="catbar" aria-label="Chủ đề blog"><div class="catbar-in"><a href="/vi/blog/ai-automation/" class="m-only">AI Automation</a><a href="/vi/blog/cau-chuyen-thuong-hieu/" aria-current="page">Câu chuyện thương hiệu</a><a href="/vi/blog/cach-lam/">Cách làm</a><a href="/vi/blog/tiem-nail/">Tiệm nail</a><a href="/vi/blog/nha-hang/">Nhà hàng</a><a href="/vi/blog/thoi-trang/">Thời trang</a><a href="/vi/blog/ban-le/">Bán lẻ &amp; TMĐT</a><a href="/vi/blog/lam-dep-spa/">Làm đẹp &amp; spa</a><a href="/vi/blog/startup-cong-nghe/">Startup &amp; công nghệ</a><a href="/vi/blog/doanh-nghiep-nho/">Doanh nghiệp nhỏ</a><a href="/vi/blog/ra-quoc-te/">Ra quốc tế</a></div></nav><script>(function(){var b=document.currentScript.previousElementSibling.firstChild,a=b.querySelector("[aria-current]");if(a&&b.scrollWidth>b.clientWidth)b.scrollLeft=a.offsetLeft-b.offsetLeft-(b.clientWidth-a.offsetWidth)/2;})()</script>
+<main id="main">
+  <article class="post-page">
+    <ol class="crumbs"><li><a href="/">Trang chủ</a></li><li><a href="/vi/blog/">Blog</a></li><li><a href="/vi/blog/cau-chuyen-thuong-hieu/">Câu chuyện thương hiệu</a></li><li><span aria-current="page">Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định</span></li></ol>
+    <header class="post-head">
+      <p class="kicker cap"><span class="dot" aria-hidden="true"></span>Câu chuyện thương hiệu</p>
+      <h1>Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định</h1>
+      <p class="lead">Stitch Fix do Katrina Lake sáng lập năm 2011, gửi cho khách những hộp quần áo được chọn bởi thuật toán kết hợp stylist thật. Về sau, công ty dùng AI tạo sinh để viết mô tả sản phẩm, có copywriter duyệt từng bản. Đây là một trong những ví dụ rõ nhất về AI và con người cùng làm marketing.</p>
+      <p class="byline">Bởi đội ngũ Bunchasake · Đăng <time datetime="2026-12-23">23/12/2026</time> · 3 phút đọc</p>
+    </header>
+    <figure class="post-hero"><img src="/img/blog/stitch-fix-brand-story.jpg" width="1600" height="900" alt="Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định" fetchpriority="high"></figure>
+    <div class="post-body">
+      <div class="takeaways"><b class="cap">Ý chính</b><ul><li>Thuật toán của Stitch Fix chọn những món khách có khả năng thích, rồi stylist thật chọn những món cuối cùng để gửi, như Fortune mô tả.</li><li>Style Shuffle, nơi khách bấm thích hay không thích từng bộ đồ, cung cấp dữ liệu sở thích mới cho các mô hình của công ty, theo Retail Brew.</li><li>Năm 2023 Stitch Fix mô tả cách làm &quot;chuyên gia trong vòng lặp&quot;: mô hình học từ bài mẫu của copywriter để soạn mô tả sản phẩm, chuyên gia duyệt trước khi dùng.</li><li>Năm 2025 công ty công bố Style Assistant, trợ lý AI trò chuyện giúp khách diễn đạt phong cách mình muốn.</li><li>Bài học cho thương hiệu nhỏ: để AI lo khối lượng và gợi ý, giữ con người cho gu thẩm mỹ và khâu duyệt cuối.</li></ul></div>
+      <details class="toc"><summary class="cap">Trong bài này</summary><ol><li><a href="#s1">Thuật toán gợi ý, stylist quyết định</a></li><li><a href="#s2">Style Shuffle: biến gu thẩm mỹ thành dữ liệu</a></li><li><a href="#s3">AI tạo sinh, có chuyên gia trong vòng lặp</a></li><li><a href="#s4">Bài học cho thương hiệu nhỏ và chuỗi đang mở rộng</a></li><li><a href="#s5">Bunchasake giúp bạn thế nào</a></li><li><a href="#s6">Câu hỏi thường gặp</a></li></ol></details>
+      <div class="prose"><p>Mua quần áo online thường là lướt qua hàng nghìn món. Stitch Fix làm ngược lại: khách trả lời vài câu hỏi về size, phong cách và ngân sách, còn công ty chọn giúp.</p>
+
+<h2 id="s1">Thuật toán gợi ý, stylist quyết định</h2>
+<p>Katrina Lake sáng lập Stitch Fix năm 2011. Mô hình của họ chạy theo hai bước. Đầu tiên, thuật toán xếp hạng những món khách có khả năng thích, dựa trên hồ sơ và phản hồi của khách. Sau đó stylist thật chọn những món cuối cùng và viết kèm một lời nhắn riêng. Theo <a href="https://fortune.com/longform/stitch-fix-data-algorithm-growth-katrina-lake/" target="_blank" rel="noopener">Fortune</a>, stylist vẫn có thể gửi món bị thuật toán chấm điểm thấp nếu chính khách yêu cầu.</p>
+<p>Lake nhiều lần nói sự kết hợp mới là điều quan trọng: thuật toán mang lại quy mô và trí nhớ, stylist mang lại óc phán đoán và mối quan hệ con người.</p>
+
+<h2 id="s2">Style Shuffle: biến gu thẩm mỹ thành dữ liệu</h2>
+<p>Để hiểu mỗi khách thích gì, Stitch Fix làm Style Shuffle, tính năng cho khách bấm thích hay không thích từng ảnh bộ đồ. Mỗi câu trả lời là dữ liệu mới cho mô hình. Theo <a href="https://www.retailbrew.com/stories/2023/04/03/how-stitch-fix-uses-ai-to-take-personalization-to-the-next-level" target="_blank" rel="noopener">Retail Brew</a>, các tín hiệu này còn giúp định hình cách công ty mô tả sản phẩm.</p>
+
+<h2 id="s3">AI tạo sinh, có chuyên gia trong vòng lặp</h2>
+<p>Năm 2023, blog công nghệ của công ty kể cách họ dùng AI tạo sinh để viết mô tả sản phẩm. Một mô hình nền được huấn luyện trên các bản mẫu do chính copywriter của Stitch Fix viết, để học đúng văn phong nhà. AI soạn mô tả với số lượng lớn, rồi copywriter và đội hàng hoá duyệt lại độ chính xác trước khi dùng, theo <a href="https://multithreaded.stitchfix.com/blog/2023/03/06/expert-in-the-loop-generative-ai-at-stitch-fix/" target="_blank" rel="noopener">Stitch Fix</a>. Công ty gọi cách làm này là "expert-in-the-loop": AI lo phần soạn, con người chịu trách nhiệm về chất lượng.</p>
+<p>Năm 2025, Stitch Fix tiến thêm một bước với Style Assistant, trợ lý AI trò chuyện giúp khách diễn đạt phong cách mình muốn, như thông báo trên <a href="https://newsroom.stitchfix.com/blog/stitch-fix-announces-latest-generative-ai-and-styling-enhancements/" target="_blank" rel="noopener">trang tin của công ty</a>.</p>
+
+<h2 id="s4">Bài học cho thương hiệu nhỏ và chuỗi đang mở rộng</h2>
+<ul>
+<li><strong>AI soạn, con người duyệt.</strong> Stitch Fix không để AI tự đăng. Thương hiệu nhỏ có thể làm y như vậy: AI soạn caption và bài giới thiệu sản phẩm, chủ shop duyệt trong vài phút; xem hướng dẫn <a href="/vi/blog/day-ai-viet-dung-giong-thuong-hieu/">bộ giọng thương hiệu cho AI</a>.</li>
+<li><strong>Dạy AI bằng bài mẫu tốt nhất của bạn.</strong> Mô hình học từ chính mô tả của copywriter. Hãy đưa cho AI mười bài đăng tốt nhất cùng quy tắc giọng văn, bản nháp sẽ nghe giống bạn.</li>
+<li><strong>Thu thập những tín hiệu nhỏ về gu.</strong> Style Shuffle chỉ là thích hay không thích. Bình chọn trên Story, câu hỏi nhanh trong chat và bình luận cũng là loại dữ liệu đó với một shop nhỏ.</li>
+<li><strong>Giữ mối quan hệ con người.</strong> Lời nhắn của stylist là một lý do khách ở lại. Tự động hoá phần lặp lại để nhân viên có thêm thời gian cho phần cá nhân, như trong hướng dẫn <a href="/vi/blog/ke-chuyen-thuong-hieu-thoi-trang/">kể chuyện thương hiệu thời trang</a>.</li>
+<li><strong>Xây hệ thống, không phải từng công cụ lẻ.</strong> Sức mạnh của Stitch Fix là dữ liệu, AI và con người được nối với nhau. Đó là cốt lõi của <a href="/vi/blog/ai-automation-cho-marketing-la-gi/">tự động hoá marketing bằng AI</a>.</li>
+</ul>
+
+<h2 id="s5">Bunchasake giúp bạn thế nào</h2>
+<p>Bunchasake dựng hệ thống AI automation cho marketing: AI viết nội dung đúng giọng thương hiệu của bạn, tự lên lịch và đăng đều trên Facebook, Instagram, TikTok, YouTube, LinkedIn và X; chatbot AI trả lời tin nhắn và chăm sóc khách hàng 24/7. Đội của bạn chỉ việc duyệt. Có ba gói: Setup (chúng tôi dựng hệ thống, đội bạn tự vận hành), Grow (hai đội cùng vận hành) và Chain (chúng tôi làm hết). Xem cách chúng tôi làm cho <a href="/vi/tu-dong-hoa-social-media/">doanh nghiệp và chuỗi đang mở rộng</a>.</p>
+
+<section class="faq">
+<h2 id="s6">Câu hỏi thường gặp</h2>
+<h3>Stitch Fix dùng AI như thế nào?</h3><p>Thuật toán xếp hạng những món mỗi khách có khả năng thích, stylist thật chọn cuối cùng, và AI tạo sinh soạn mô tả sản phẩm để chuyên gia duyệt. Năm 2025 công ty công bố trợ lý trò chuyện Style Assistant.</p>
+<h3>"Expert-in-the-loop" nghĩa là gì?</h3><p>AI soạn bản nháp với số lượng lớn, người có chuyên môn như copywriter duyệt và phê duyệt trước khi dùng, nên chất lượng và độ chính xác vẫn nằm trong tay con người.</p>
+<h3>Thương hiệu thời trang nhỏ có làm theo cách này được không?</h3><p>Được. AI có thể soạn bài đăng và caption sản phẩm đúng giọng thương hiệu từ bài mẫu của bạn, bạn duyệt từng bài và tự giữ phần trả lời cá nhân với khách.</p>
+</section></div>
+      <div class="cta-box"><p>Bạn muốn AI viết và đăng nội dung đúng giọng thương hiệu mỗi ngày, đội của bạn chỉ việc duyệt? Hãy nói cho chúng tôi nhu cầu của bạn.</p><div class="cta-row"><a class="btn" href="/vi/tu-dong-hoa-social-media/">AI tự động hoá social media <span aria-hidden="true">→</span></a><a class="btn line" href="mailto:hello@bunchasake.com?subject=Stitch%20Fix%3A%20th%C6%B0%C6%A1ng%20hi%E1%BB%87u%20th%E1%BB%9Di%20trang%20n%C6%A1i%20thu%E1%BA%ADt%20to%C3%A1n%20g%E1%BB%A3i%20%C3%BD%2C%20con%20ng%C6%B0%E1%BB%9Di%20quy%E1%BA%BFt%20%C4%91%E1%BB%8Bnh">Gửi email <span aria-hidden="true">↗</span></a></div><small>hello@bunchasake.com</small></div>
+      <div class="author"><p>Bài do đội ngũ Bunchasake viết, những người dựng hệ thống AI automation cho marketing, làm việc giữa Việt Nam và Ý. Chúng tôi cập nhật bài khi lời khuyên thay đổi.</p></div>
+      <p class="back"><a href="/vi/blog/">← Tất cả bài viết</a></p>
+    </div>
+  </article>
+  <section class="sec"><div class="sec-head"><h2>Từ blog</h2></div><div class="links"><a href="/vi/blog/cau-chuyen-thuong-hieu-chipotle-chatbot/"><span style="color:inherit;transform:none">Chipotle: chuỗi burrito biến tin nhắn, ứng dụng và tích điểm thành kênh bán hàng<small>Chipotle cho khách đặt burrito bằng cách nhắn tin với chatbot Pepper trên Messenger, và xây kênh số chiếm hơn một phần ba doanh thu. Bài học cho nhà hàng.</small></span><span aria-hidden="true">→</span></a><a href="/vi/blog/cau-chuyen-thuong-hieu-loreal-ai/"><span style="color:inherit;transform:none">L'Oréal: tập đoàn làm đẹp lớn nhất thế giới biến AI thành chuyên viên tư vấn<small>Năm 2018 L'Oréal mua công ty AR ModiFace, rồi xây Beauty Genius, trợ lý làm đẹp AI trên web và WhatsApp. Cách họ làm và bài học cho thương hiệu làm đẹp.</small></span><span aria-hidden="true">→</span></a><a href="/vi/blog/cau-chuyen-thuong-hieu-cadbury-not-just-a-cadbury-ad/"><span style="color:inherit;transform:none">Cadbury &quot;Not Just a Cadbury Ad&quot;: khi thương hiệu lớn dùng AI quảng cáo giúp tiệm nhỏ<small>Năm 2021, Cadbury dùng AI để hàng nghìn tiệm nhỏ ở Ấn Độ có quảng cáo miễn phí với Shah Rukh Khan đọc tên tiệm mình. Câu chuyện và bài học cho thương hiệu nhỏ.</small></span><span aria-hidden="true">→</span></a><a href="/vi/blog/cau-chuyen-thuong-hieu-burger-king-whopper-detour/"><span style="color:inherit;transform:none">Burger King Whopper Detour: dùng định vị điện thoại để mời khách sang quán mình<small>Năm 2018, Burger King dùng định vị điện thoại để bán Whopper giá 1 xu cho người đứng gần McDonald's, đẩy ứng dụng lên top. Câu chuyện và bài học cho quán nhỏ.</small></span><span aria-hidden="true">→</span></a></div></section>
+</main>
+<footer class="foot" id="contact">
+  <div class="foot-top">
+    <div><h2>Hãy nói cho chúng tôi <em>nhu cầu của bạn.</em></h2><p class="sub">Viết cho chúng tôi vài dòng về doanh nghiệp của bạn. Chúng tôi đọc, chuẩn bị câu hỏi và hẹn một buổi trò chuyện 30 phút online.</p></div>
+    <div class="mail-card">
+      <span class="cap">Liên hệ email</span>
+      <a class="mail-big" href="mailto:hello@bunchasake.com" id="mail">hello@bunchasake.com</a>
+      <nav class="mail-soc" aria-label="Mạng xã hội"><a href="https://www.facebook.com/bunchasake/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/buncha_sake/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@buncha_sake" target="_blank" rel="noopener">Threads</a><a href="https://www.linkedin.com/in/morapost/" target="_blank" rel="noopener">LinkedIn</a></nav>
+    </div>
+  </div>
+  <nav class="foot-cols" aria-label="Footer">
+    <div><b class="cap">Dành cho ai</b><a href="/vi/marketing-tiem-nail/">Tiệm nail</a><a href="/vi/marketing-nha-hang/">Nhà hàng &amp; F&amp;B</a><a href="/vi/marketing-doanh-nghiep-viet-o-nuoc-ngoai/">Doanh nghiệp Việt ở nước ngoài</a><a href="/vi/marketing-thuong-hieu-viet-ra-quoc-te/">Thương hiệu Việt ra quốc tế</a></div>
+    <div><b class="cap">AI Automation</b><a href="/vi/tu-dong-hoa-social-media/">AI tự động hoá social media</a><a href="/vi/tu-dong-hoa-social-media-tiem-nail/">AI Automation cho tiệm nail</a><a href="/vi/tu-dong-hoa-social-media-nha-hang/">AI Automation cho nhà hàng</a></div>
+    <div><b class="cap">Blog</b><a href="/vi/blog/cau-chuyen-thuong-hieu-stitch-fix-ai/">Stitch Fix: thương hiệu thời trang nơi thuật toán gợi ý, con người quyết định</a><a href="/vi/blog/cau-chuyen-thuong-hieu-chipotle-chatbot/">Chipotle: chuỗi burrito biến tin nhắn, ứng dụng và tích điểm thành kênh bán hàng</a><a href="/vi/blog/cau-chuyen-thuong-hieu-loreal-ai/">L'Oréal: tập đoàn làm đẹp lớn nhất thế giới biến AI thành chuyên viên tư vấn</a><a href="/vi/blog/cau-chuyen-thuong-hieu-cadbury-not-just-a-cadbury-ad/">Cadbury &quot;Not Just a Cadbury Ad&quot;: khi thương hiệu lớn dùng AI quảng cáo giúp tiệm nhỏ</a><a href="/vi/blog/">Tất cả bài viết →</a></div>
+    <div><b class="cap">Bunchasake</b><a href="/">Trang chủ</a><a href="/#du-an">Dự án</a><a href="mailto:hello@bunchasake.com">hello@bunchasake.com</a></div>
+  </nav>
+  <div class="legal">
+    <p>© 2026 Bunchasake — Built by Impact Investments S.R.L. · VAT ID IT01331310324 · Via Guido Zanetti 1, 34133 Trieste (TS), Italy</p>
+    <p>Operated by Mora AI Business (household business) · Vietnam</p>
+    <nav class="legal-links" aria-label="Legal"><a href="mailto:hello@bunchasake.com">hello@bunchasake.com</a><a href="/vi/blog/">Blog</a><a href="/#goi">Pricing</a><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of service</a><a href="/refund-policy/">Refunds &amp; cancellations</a></nav>
+  </div>
+</footer>
+</body>
+</html>

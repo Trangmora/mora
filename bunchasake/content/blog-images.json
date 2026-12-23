@@ -642,5 +642,12 @@
   "photo": "https://unsplash.com/photos/a-plate-of-chicken-black-beans-corn-and-salsa-cIXQYJ8V0Gw?utm_source=bunchasake&utm_medium=referral",
   "id": "cIXQYJ8V0Gw",
   "alt": "A plate of chicken, black beans, corn, and salsa"
+ },
+ "stitch-fix-brand-story": {
+  "user": "Artem Beliaikin",
+  "link": "https://unsplash.com/@belart84",
+  "photo": "https://unsplash.com/photos/clothes-hanged-on-clothes-hanger-UdQt3FT6rxM?utm_source=bunchasake&utm_medium=referral",
+  "id": "UdQt3FT6rxM",
+  "alt": "Clothes hanged on clothes hanger"
  }
 }
