@@ -22,6 +22,9 @@ Xem `script.json` (op1, op2, s1–s11, out). Không nói "từ hôm nay". Không
 | Hàng không rõ nguồn gốc dưới 3 triệu | cảnh cáo hoặc 0,5–1 triệu | vietnamplus.vn | Trung bình (baochinhphu ghi bậc thấp nhất 5–10 triệu giá trị hàng: lệch) |
 | Hàng không rõ nguồn gốc từ 100 triệu | 40–50 triệu | 2 bài báo | Khá |
 
+## Kiểm lại 25/12/2026
+Không sửa script.json. s6 (hàng giả dưới 10 triệu → 10–20 triệu) đã có nguồn chính thức baochinhphu.vn + VietnamPlus/VTV + Báo Tin tức, Doanh nghiệp & Kinh tế xanh: đạt. s7 bậc thấp nhất (dưới 3 triệu: cảnh cáo hoặc 0,5–1 triệu) có VietnamPlus + LuatVietnam, Dân trí: đạt chuẩn ≥1 chính thức + 1 khác. Cụm "Theo báo chí" ở s6 có thể giữ (an toàn) hoặc đổi thành "Theo nghị định" nếu muốn; nếu đổi phải đếm lại ký tự. Chi tiết nguồn: sources.md mục "Kiểm lại 25/12/2026". Hai mục s6, s7 dưới đây coi như đã xử lý.
+
 ## Chỗ cần chủ kênh lưu ý
 - **s6 (hàng giả dưới 10 triệu → 10–20 triệu)**: chỉ 1 báo, các báo lệch nhau về bậc phạt (có bài ghi 5–10 triệu cho hàng 10–30 triệu). Phải đọc toàn văn điều về hàng giả (Điều 12?) trên vanban.chinhphu.vn; không kiểm được thì bỏ câu thứ hai của s6.
 - **s7 bậc thấp nhất** (dưới 3 triệu: cảnh cáo / 0,5–1 triệu): VietnamPlus ghi vậy, bài baochinhphu bắt đầu bậc từ 5–10 triệu giá trị hàng. Đối chiếu toàn văn trước khi thu giọng.
