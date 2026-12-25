@@ -1,18 +1,60 @@
 {
 "vi": [
-["op1", "Từ ngày một tháng một năm 2027, ô tô đi đăng kiểm sẽ không còn được dán tem kiểm định trên kính lái. Thời hạn kiểm định của xe được quản lý bằng dữ liệu điện tử."],
-["op2", "Video này giải thích: căn cứ là văn bản nào, bỏ tem thì chứng minh xe còn hạn ra sao, và bạn nên làm gì."],
-["s1", "Căn cứ là Nghị định số tám mươi chín năm 2026 của Chính phủ, ban hành ngày ba mươi tháng ba năm 2026, quy định về dịch vụ kiểm định xe cơ giới, cơ sở đăng kiểm và niên hạn sử dụng của xe."],
-["s2", "Nghị định có hiệu lực từ ngày một tháng bảy năm 2026, nhưng việc dán tem được giữ đến hết năm. Thông tư số ba mươi năm 2026 của Bộ Xây dựng ghi: tem kiểm định vẫn được dán đến hết ngày ba mươi mốt tháng mười hai năm 2026, trừ xe mô tô, xe gắn máy."],
-["s3", "Tem kiểm định là tấm tem dán ở mặt trong kính chắn gió phía trước, cho biết xe đã qua kiểm định. Tem đi kèm giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường."],
-["s4", "Từ ngày một tháng ba năm 2026, các cơ sở đăng kiểm trên toàn quốc đã cấp giấy chứng nhận kiểm định ở dạng điện tử. Năm 2026 là giai đoạn chuyển tiếp: xe vừa có giấy chứng nhận điện tử, vừa có tem dán trên kính."],
-["s5", "Từ ngày một tháng một năm 2027, ô tô không còn phải dán tem kiểm định trên kính trước. Kết quả và thời hạn kiểm định được lưu trong cơ sở dữ liệu của cơ quan đăng kiểm."],
-["s6", "Cần nói rõ: bỏ tem không phải là bỏ đăng kiểm. Xe vẫn phải kiểm định theo đúng chu kỳ. Xe quá hạn kiểm định mà vẫn lưu thông vẫn có thể bị xử phạt theo quy định hiện hành."],
-["s7", "Không có tem thì kiểm tra thế nào? Theo thông tin đã công bố, cơ quan đăng kiểm chia sẻ dữ liệu với các lực lượng chức năng. Tình trạng kiểm định được xác định qua hệ thống dữ liệu kết nối, kết hợp camera."],
-["s8", "Chủ xe tự kiểm tra bằng cách nào? Bạn vào trang tra cứu giấy chứng nhận kiểm định điện tử của Cục Đăng kiểm Việt Nam. Nhập biển số xe, màu biển số, sáu số cuối của số khung và loại phương tiện."],
-["s9", "Giấy chứng nhận điện tử ghi thời hạn hiệu lực, mức khí thải xe đạt được và có mã QR để xác thực. Theo báo chí, chủ xe sẽ được nhắc qua số điện thoại khi sắp hết hạn. Cách xử lý tem đang dán trên xe còn chờ hướng dẫn chi tiết."],
-["s10", "Bạn nên làm gì? Một: tra cứu ngay ngày hết hạn kiểm định của xe mình và ghi lại. Hai: khi đi đăng kiểm, kiểm tra số điện thoại chủ xe trên hồ sơ còn đúng không, để nhận thông báo."],
-["s11", "Ba: đặt lịch đăng kiểm trước khi hết hạn, không đợi đến ngày cuối. Bốn: chỉ tra cứu trên trang chính thức của Cục Đăng kiểm, cảnh giác với tin nhắn, đường link lạ mạo danh đăng kiểm."],
-["out", "Nội dung chỉ mang tính thông tin, không phải tư vấn pháp lý. Hãy kiểm tra văn bản gốc."]
+[
+"op1",
+"Từ ngày mai, một tháng một năm 2027, ô tô đi đăng kiểm sẽ không còn được dán tem kiểm định trên kính lái. Thời hạn kiểm định của xe được quản lý bằng dữ liệu điện tử."
+],
+[
+"op2",
+"Video này giải thích: căn cứ là văn bản nào, bỏ tem thì chứng minh xe còn hạn ra sao, và bạn nên làm gì."
+],
+[
+"s1",
+"Căn cứ là Nghị định số tám mươi chín năm 2026 của Chính phủ, ban hành ngày ba mươi tháng ba năm 2026, quy định về dịch vụ kiểm định xe cơ giới, cơ sở đăng kiểm và niên hạn sử dụng của xe."
+],
+[
+"s2",
+"Nghị định có hiệu lực từ ngày một tháng bảy năm 2026, nhưng việc dán tem được giữ đến hết năm. Thông tư số ba mươi của Bộ Xây dựng, ban hành năm 2026, ghi: tem kiểm định vẫn được dán đến hết ngày ba mươi mốt tháng mười hai năm 2026, trừ xe mô tô, xe gắn máy."
+],
+[
+"s3",
+"Tem kiểm định là tấm tem dán ở mặt trong kính chắn gió phía trước, cho biết xe đã qua kiểm định. Tem đi kèm giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường."
+],
+[
+"s4",
+"Từ ngày một tháng ba năm 2026, các cơ sở đăng kiểm trên toàn quốc đã cấp giấy chứng nhận kiểm định ở dạng điện tử. Năm 2026 là giai đoạn chuyển tiếp: xe vừa có giấy chứng nhận điện tử, vừa có tem dán trên kính."
+],
+[
+"s5",
+"Từ ngày một tháng một năm 2027, ô tô không còn phải dán tem kiểm định trên kính trước. Kết quả và thời hạn kiểm định được lưu trong cơ sở dữ liệu của cơ quan đăng kiểm."
+],
+[
+"s6",
+"Cần nói rõ: bỏ tem không phải là bỏ đăng kiểm. Xe vẫn phải kiểm định theo đúng chu kỳ. Xe quá hạn kiểm định mà vẫn lưu thông vẫn có thể bị xử phạt theo quy định hiện hành."
+],
+[
+"s7",
+"Không có tem thì kiểm tra thế nào? Theo thông tin đã công bố, cơ quan đăng kiểm chia sẻ dữ liệu với các lực lượng chức năng. Tình trạng kiểm định được xác định qua hệ thống dữ liệu kết nối, kết hợp camera."
+],
+[
+"s8",
+"Chủ xe tự kiểm tra bằng cách nào? Bạn vào trang tra cứu giấy chứng nhận kiểm định điện tử của Cục Đăng kiểm Việt Nam. Nhập biển số xe, màu biển số, sáu số cuối của số khung và loại phương tiện."
+],
+[
+"s9",
+"Giấy chứng nhận điện tử ghi thời hạn hiệu lực, mức khí thải xe đạt được và có mã QR để xác thực. Theo thông tin đã công bố, chủ xe sẽ được nhắc qua số điện thoại khi sắp hết hạn. Với tem đang dán trên xe, nếu còn băn khoăn, bạn hãy hỏi trung tâm đăng kiểm."
+],
+[
+"s10",
+"Bạn nên làm gì? Một: tra cứu ngay ngày hết hạn kiểm định của xe mình và ghi lại. Hai: khi đi đăng kiểm, kiểm tra số điện thoại chủ xe trên hồ sơ còn đúng không, để nhận thông báo."
+],
+[
+"s11",
+"Ba: đặt lịch đăng kiểm trước khi hết hạn, không đợi đến ngày cuối. Bốn: chỉ tra cứu trên trang chính thức của Cục Đăng kiểm, cảnh giác với tin nhắn, đường link lạ mạo danh đăng kiểm."
+],
+[
+"out",
+"Nội dung chỉ mang tính thông tin, không phải tư vấn pháp lý. Hãy kiểm tra văn bản gốc."
+]
 ]
 }

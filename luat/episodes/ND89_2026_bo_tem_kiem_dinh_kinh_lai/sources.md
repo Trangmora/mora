@@ -23,4 +23,6 @@
 18. VTV8, "Tem đăng kiểm mới bỏ ngày hết hạn: Tài xế cần làm gì để tránh bị phạt?" (tem mẫu mới chỉ ghi tháng/năm – không đưa vào lời): https://vtv8.vtv.vn/tem-dang-kiem-moi-bo-ngay-het-han-tai-xe-can-lam-gi-de-tranh-bi-phat-10726031322131741.htm
 
 ## Ảnh
-Chưa tìm (chờ giọng). Gợi ý Unsplash: "car windshield", "car inspection garage", "dashboard smartphone". Không dùng ảnh có biển số xe thật.
+Ảnh minh họa Unsplash (giấy phép Unsplash; không có mặt người, không có biển số đọc được):
+- `img/kinh.jpg`: Val Do, https://unsplash.com/photos/a-close-up-of-a-car-dashboard-with-rain-coming-down-zDsKzzZagys
+- `img/highway.jpg`: Jamie Zhang, https://unsplash.com/photos/an-aerial-view-of-a-highway-with-many-cars-on-it-hXVliZIDVpk (dùng lại từ tập ND168_2026_bang_phat_xe_may_o_to)

@@ -1,0 +1,13 @@
+{"k_tem": ["op1", "không còn được dán"], "k_dt": ["op1", "Thời hạn kiểm định"],
+ "k_m1": ["op2", "văn bản nào"], "k_m2": ["op2", "bỏ tem thì"], "k_m4": ["op2", "bạn nên làm gì"],
+ "k_nd": ["s1", "Nghị định số"], "k_bh": ["s1", "ban hành ngày"], "k_qd": ["s1", "quy định về"],
+ "k_hl": ["s2", "có hiệu lực"], "k_tt": ["s2", "Thông tư số"], "k_31": ["s2", "ba mươi mốt tháng"], "k_mt": ["s2", "trừ xe mô tô"],
+ "k_mtk": ["s3", "mặt trong kính"], "k_gcn": ["s3", "Tem đi kèm"],
+ "k_ct": ["s4", "giai đoạn chuyển tiếp"],
+ "k_csdl": ["s5", "Kết quả và thời hạn"],
+ "k_q": ["s6", "Cần nói rõ"], "k_ck": ["s6", "đúng chu kỳ"], "k_xp": ["s6", "Xe quá hạn"],
+ "k_kt": ["s7", "Theo thông tin"], "k_cs": ["s7", "chia sẻ dữ liệu"], "k_cam": ["s7", "kết hợp camera"],
+ "k_tc": ["s8", "Bạn vào trang"], "k_bs": ["s8", "Nhập biển số"], "k_sk": ["s8", "sáu số cuối"], "k_lpt": ["s8", "loại phương tiện"],
+ "k_hh": ["s9", "thời hạn hiệu lực"], "k_kh": ["s9", "mức khí thải"], "k_qr": ["s9", "mã QR"], "k_sdt": ["s9", "nhắc qua số điện thoại"], "k_hoi": ["s9", "Với tem đang dán"],
+ "k_e1": ["s10", "Một:"], "k_e2": ["s10", "Hai:"], "k_e3": ["s11", "Ba:"], "k_e4": ["s11", "Bốn:"],
+ "k_src": ["out", "Hãy kiểm tra"]}
