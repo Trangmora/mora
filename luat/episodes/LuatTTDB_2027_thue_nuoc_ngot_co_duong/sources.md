@@ -16,4 +16,5 @@
 11. Thư viện Pháp luật, "Nước ngọt sẽ chịu thuế tiêu thụ đặc biệt từ năm 2027": https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/nuoc-ngot-se-chiu-thue-tieu-thu-dac-biet-tu-nam-2027-12776.html
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng có thể tìm 1 lượt Unsplash "soft drink cans" hoặc "sugar drink" (không nhãn hiệu rõ), hoặc vẽ bằng `icon()`.
+- `img/cola.jpg`: K8, "clear drinking glass with brown liquid", Unsplash: https://unsplash.com/photos/clear-drinking-glass-with-brown-liquid-hJJAyrscf_A
+
