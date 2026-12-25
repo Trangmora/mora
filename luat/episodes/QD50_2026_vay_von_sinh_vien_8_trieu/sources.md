@@ -21,4 +21,6 @@
 16. Lawplayer (toàn văn từ Công báo, chưa đọc): https://lawplayer.com/vn/act/vn-congbao-470918
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng có thể tìm 1 lượt Unsplash "university students library" hoặc "graduation cap money" (không rõ mặt), hoặc vẽ bằng `icon()` (mũ tốt nghiệp, đồng tiền, giấy tờ).
+- `img/books.jpg`: Debby Hudson, Unsplash: https://unsplash.com/photos/pile-of-books-beside-white-printer-paper-and-black-ballpoint-pen-asviIGR3CPE
+- `img/grads.jpg`: Joshua Hoehne, Unsplash: https://unsplash.com/photos/graduates-in-light-blue-gowns-iggWDxHTAUQ
+- `img/cap.jpg`: RUT MIIT, Unsplash: https://unsplash.com/photos/graduation-cap-held-before-university-building-RpxgkJRqg5I

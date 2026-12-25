@@ -1,0 +1,12 @@
+{"k_ans": ["op1", "Từ hôm nay"], "k_8": ["op1", "tám triệu"], "k_x2": ["op1", "gấp đôi"],
+ "k_m1": ["op2", "văn bản nào"], "k_m2": ["op2", "ai được vay"], "k_m3": ["op2", "vay bao nhiêu"], "k_m4": ["op2", "lãi suất"], "k_m5": ["op2", "bạn nên làm gì"],
+ "k_qd": ["s1", "Quyết định số"], "k_bh": ["s1", "ban hành tháng"], "k_hl": ["s1", "có hiệu lực"], "k_tt": ["s1", "thay thế"],
+ "k_nn": ["s2", "của Nhà nước"], "k_nh": ["s2", "Ngân hàng Chính sách"], "k_hp": ["s2", "hỗ trợ chi phí"],
+ "k_dh": ["s3", "đại học"], "k_ba": ["s3", "ba nhóm"], "k_n1": ["s3", "Nhóm một"], "k_n2": ["s4", "Nhóm hai"], "k_n3": ["s4", "Nhóm ba"],
+ "k_x1": ["s5", "Ủy ban nhân dân"], "k_y1": ["s5", "Năm thứ nhất"], "k_y2": ["s5", "Từ năm thứ hai"], "k_hs": ["s5", "Hồ sơ cụ thể"],
+ "k_tr": ["s6", "Mức tối đa"], "k_cu": ["s6", "Ngân hàng Chính sách"], "k_kp": ["s6", "không phải ai"],
+ "k_ls": ["s7", "lãi suất cho vay hộ nghèo"], "k_ttg": ["s7", "do Thủ tướng"],
+ "k_kt": ["s8", "Theo quy định"], "k_12": ["s8", "mười hai tháng"], "k_tth": ["s8", "trả trước hạn"], "k_hoi": ["s8", "Thời hạn trả nợ"],
+ "k_cu1": ["s9", "Hợp đồng tín dụng"], "k_mo": ["s9", "Mức vay mới"],
+ "k_e1": ["s10", "Một:"], "k_e2": ["s10", "Hai:"], "k_e3": ["s11", "Ba:"], "k_e4": ["s11", "Bốn:"],
+ "k_src": ["out", "Hãy kiểm tra"]}
