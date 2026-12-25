@@ -21,4 +21,5 @@
 - Còn lưu ý: chưa có nguồn chính thức thứ hai (ngoài VietnamPlus) cho bậc s7; vẫn nên liếc Điều 12, Điều 17 toàn văn trước khi thu giọng nếu có thời gian.
 
 ## Ảnh
-Chưa tìm (chờ giọng). Gợi ý từ khóa Unsplash: "market stall goods", "shopping bags", "warehouse boxes". Không dùng ảnh rõ mặt người gắn với hàng giả.
+- `img/stall.jpg`: Eugene Chystiakov, Unsplash – https://unsplash.com/photos/a-stall-overflowing-with-various-goods-and-merchandise-pcpjjcxKnUs (sạp hàng chụp từ trên cao, người bán quay lưng, không rõ mặt; ảnh minh họa, không gắn với hàng giả).
+- `img/boxes.jpg`: CHUTTERSNAP, Unsplash – https://unsplash.com/photos/brown-cardboard-boxes-on-white-metal-rack-BNBA1h-NgdY (kho thùng hàng).

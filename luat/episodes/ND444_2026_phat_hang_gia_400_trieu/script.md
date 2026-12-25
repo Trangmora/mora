@@ -1,6 +1,6 @@
 # ND444_2026_phat_hang_gia_400_trieu – Bán hàng giả phạt tới 400 triệu đồng từ 01/02/2027 (NĐ 444/2026/NĐ-CP)
 
-**TRẠNG THÁI: chờ giọng.** Viết lời sáng 23/12/2026. ElevenLabs hết ký tự (đặt lại 25/12/2026) nên chưa thu giọng, chưa có keys.json, subs.json, scenes.js, video. Lời đọc 2.479 ký tự (14 đoạn), dự kiến khoảng 2 phút – 2 phút 5 giây ở TEMPO 1.15.
+**TRẠNG THÁI: đã dựng video (tối 25/12/2026).** Giọng thu một lần (ElevenLabs eleven_v3, TEMPO 1.15, 2.479 ký tự, 14 đoạn), kiểm bằng scribe_v1: mọi con số, ngày tháng đúng lời. Thời lượng lời 147,3 giây. Video: `luat/videos/ND444_2026_phat_hang_gia_400_trieu_vi.mp4`. Lên kênh dự kiến 09:00 26/12/2026.
 
 **Vì sao chọn:** văn bản mới (ký 17/12/2026, Chính phủ công bố 22/12/2026, báo đưa tin 22–23/12) – đúng khung "tin trong ngày". Mức phạt tác động trực tiếp hộ kinh doanh, người bán nhỏ, người bán online, và người mua. Chưa có tập (grep "444/2026" trong episodes/, schedule.json, trend_log: không có). Khác QD2368 (đề án chống hàng giả, không có mức phạt) và ND248 (định danh người livestream); lời KHÔNG nói về livestream để tránh trùng.
 
