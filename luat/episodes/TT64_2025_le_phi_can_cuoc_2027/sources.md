@@ -23,5 +23,8 @@
 18. LuatVietnam, "Từ 15/8/2026, người có VNeID mức 2 được miễn lệ phí cấp đổi, cấp lại thẻ căn cước": https://luatvietnam.vn/tin-van-ban-moi/tu-15-8-2026-nguoi-co-vneid-muc-2-duoc-mien-le-phi-cap-doi-cap-lai-the-can-cuoc-186-111579-article.html
 19. Thư viện Pháp luật, "Thông tư 117/2026/TT-BTC…": https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-117-2026-TT-BTC-mien-giam-mot-so-khoan-phi-de-trien-khai-Nghi-quyet-66-22-2026-NQ-CP-720281.aspx
 
+20. Sở VHTTDL Đồng Nai, "Thông tư số 64/2025/TT-BTC ngày 30 tháng 6 năm 2025 của Bộ trưởng Bộ Tài chính…": https://svhttdl.dongnai.gov.vn/vi/news/cai-cach-hanh-chinh/thong-tu-so-64-2025-tt-btc-ngay-30-thang-6-nam-2025-cua-bo-truong-bo-tai-chinh-quy-dinh-muc-thu-mien-mot-so-khoan-phi-le-phi-nham-ho-tro-cho-doanh-nghiep-nguoi-dan-231.html
+21. Thư viện Pháp luật, "Thông tư 64/2025/TT-BTC…": https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-64-2025-TT-BTC-mien-mot-so-khoan-phi-le-phi-nham-ho-tro-doanh-nghiep-nguoi-dan-662967.aspx
+
 ## Ảnh
-Chưa tải ảnh. Khi dựng: vẽ thẻ căn cước bằng `icon()` (KHÔNG dùng ảnh thẻ thật có mặt người, số định danh), hoặc 1 lượt Unsplash "smartphone government app" / "id card desk" (không rõ mặt).
+- `img/phone.jpg`: freestocks, Unsplash, https://unsplash.com/photos/selective-focus-photography-of-person-using-smartphone-mw6Onwg4frY (tay cầm điện thoại, không rõ mặt). Thẻ căn cước không dùng ảnh thật.

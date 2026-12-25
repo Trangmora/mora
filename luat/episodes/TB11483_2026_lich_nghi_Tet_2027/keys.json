@@ -1,0 +1,13 @@
+{"k_ans": ["op1", "Cán bộ, công chức"], "k_tu": ["op1", "từ thứ Năm"], "k_dn0": ["op1", "Người làm ở doanh nghiệp"],
+ "k_m1": ["op2", "văn bản nào"], "k_m2": ["op2", "bảy ngày gồm"], "k_m3": ["op2", "doanh nghiệp cho nghỉ"], "k_m4": ["op2", "bạn nên làm gì"],
+ "k_tb": ["s1", "Thông báo số"], "k_bnv": ["s1", "của Bộ Nội vụ"], "k_ngay": ["s1", "ban hành ngày"], "k_ve": ["s1", "về việc nghỉ"],
+ "k_bl": ["s2", "Bộ luật Lao động"], "k_112": ["s2", "Điều một trăm mười hai"], "k_5": ["s2", "năm ngày"], "k_ttg": ["s2", "do Thủ tướng"], "k_tbn": ["s2", "Bộ Nội vụ thông báo"],
+ "k_ad": ["s3", "áp dụng cho"], "k_cq": ["s3", "ở cơ quan nhà nước"], "k_sn": ["s3", "đơn vị sự nghiệp"], "k_tc": ["s3", "tổ chức chính trị"], "k_gom": ["s3", "Gồm năm ngày"], "k_23": ["s3", "hai ngày trước Tết"], "k_3s": ["s3", "ba ngày sau Tết"],
+ "k_m1t": ["s4", "Mùng một Tết"], "k_t7": ["s4", "Thứ Bảy và Chủ nhật"], "k_bu": ["s4", "nghỉ bù hai ngày"], "k_tong": ["s4", "Tổng cộng"], "k_28": ["s4", "hai mươi tám tháng Chạp"],
+ "k_pa": ["s5", "hai phương án"], "k_10": ["s5", "mười ngày"], "k_chot": ["s5", "Phương án được chốt"],
+ "k_q6": ["s6", "Người lao động ở doanh nghiệp"], "k_ba": ["s6", "một trong ba"], "k_p1": ["s6", "Một: nghỉ"], "k_p2": ["s6", "Hai: nghỉ"], "k_p3": ["s6", "Ba: nghỉ"],
+ "k_du": ["s7", "đủ năm ngày"], "k_nb": ["s7", "Ngày nghỉ hằng tuần"], "k_kk": ["s7", "khuyến khích"],
+ "k_30": ["s8", "ít nhất ba mươi ngày"], "k_ky": ["s8", "Kỳ nghỉ bắt đầu"], "k_han": ["s8", "hạn thông báo"], "k_con": ["s8", "chỉ còn ít ngày"],
+ "k_bl9": ["s9", "Theo Bộ luật"], "k_300": ["s9", "ba trăm phần trăm"], "k_ck": ["s9", "chưa kể"],
+ "k_e1": ["s10", "Một:"], "k_e2": ["s10", "Hai:"], "k_e3": ["s11", "Ba:"], "k_e4": ["s11", "Bốn:"], "k_cd": ["s11", "Có vướng mắc"],
+ "k_src": ["out", "Hãy kiểm tra"]}

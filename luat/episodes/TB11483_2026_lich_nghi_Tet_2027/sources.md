@@ -27,4 +27,6 @@
 22. Bộ luật Lao động số 45/2019/QH14, Điều 98 (tiền lương làm thêm), Điều 111 khoản 3 (nghỉ bù ngày nghỉ hằng tuần), Điều 112 (nghỉ lễ, tết): kiến thức nền, đối chiếu trên vbpl.vn.
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng: vẽ tờ lịch, cành đào/mai, bao lì xì bằng `icon()`; hoặc 1 lượt Unsplash "lunar new year calendar" / "peach blossom vietnam" (không rõ mặt người).
+(1 lượt tìm Unsplash "peach blossom lunar new year", 25/12/2026; không có mặt người)
+- `img/dao.jpg`: Duy Le Duc, "Peach blossoms with red ornaments on branches": https://unsplash.com/photos/peach-blossoms-with-red-ornaments-on-branches-3sMKy6-dqws
+- `img/lantern.jpg`: Declan Sun, "Red lanterns hang among blooming plum blossoms": https://unsplash.com/photos/red-lanterns-hang-among-blooming-plum-blossoms-OsGj8Srb4GI

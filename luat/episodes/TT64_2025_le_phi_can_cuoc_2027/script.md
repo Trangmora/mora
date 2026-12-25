@@ -1,15 +1,20 @@
 # TT64_2025_le_phi_can_cuoc_2027 – Lệ phí căn cước 2027: hết giảm 50% từ 1/1/2027 (Thông tư 64/2025/TT-BTC, 73/2024/TT-BTC, 117/2026/TT-BTC)
 
-**TRẠNG THÁI: chờ giọng.** Viết lời sáng 13/12/2026. ElevenLabs hết ký tự (đặt lại 25/12/2026) nên chưa thu giọng, chưa có keys.json, subs.json, scenes.js, video. Lời đọc 2.564 ký tự (14 đoạn), dự kiến khoảng 2 phút – 2 phút 15 giây ở TEMPO 1.15.
+**TRẠNG THÁI: đã dựng video (đêm 25/12/2026).** `luat/videos/TT64_2025_le_phi_can_cuoc_2027_vi.mp4`, 2 phút 46 giây (166 giây), 1080p, có tiếng, không nhạc. Dự kiến lên kênh 09:00 ngày 28/12/2026 (chưa sửa schedule.json, chưa đăng). Lời đọc 2.544 ký tự (14 đoạn), thu một lần ElevenLabs eleven_v3, TEMPO 1.15; kiểm scribe_v1 một lần: mọi số, ngày khớp (chỉ "VNeID" bị chép thành "VNElD", giọng đọc đúng).
 
-**Vì sao chọn:** khung 10–16/12/2026 không thấy văn bản đời thường mới đạt chuẩn (NĐ 438/2026 CSDL di cư: không tác động trực tiếp; NĐ 396, 437 đã loại). Đề tài lệ phí căn cước tác động trực tiếp mọi người đổi/làm lại thẻ, mốc 01/01/2027 rõ trong điều khoản Thông tư 64/2025 (toàn văn trên xaydungchinhsach.chinhphu.vn và vbpl.vn), có ≥2 nguồn chính thức độc lập cho từng con số chính. Chưa có tập, chưa có trong schedule.json.
-
-**Ngày nên lên:** 26–31/12/2026 09:00 (sau khi có giọng 25/12, TRƯỚC mốc 01/01/2027; người xem còn kịp đổi thẻ với mức giảm). Lịch hiện kín tới đầu 1/2027 nên chủ kênh đổi chỗ một video thường trong 26–31/12; cách tập ND320 (liên kết VNeID 31/12) ít nhất 2 ngày. Nếu lên sau 01/01/2027: sửa op1 ("đã kết thúc"), s5 ("Trong năm 2026, cấp đổi chỉ là…"), giữ s8 (miễn tới 28/02/2027). Lên sau 28/02/2027 thì bỏ s6–s8 hoặc không đăng.
+**Sửa lời trước khi thu (25/12/2026):**
+- op1: thêm "Chỉ còn vài ngày nữa," và "sẽ kết thúc vào" (đúng khi lên 28/12/2026).
+- s5: bỏ mức 25.000/35.000 đồng (là phép tính, không phải số của văn bản) và bỏ câu "áp dụng cả trực tiếp lẫn trực tuyến" (1 nguồn). Lời mới: "chỉ phải nộp một nửa mức gốc… từ năm 2027, nếu không thuộc diện được miễn, số tiền phải nộp sẽ gấp đôi so với năm 2026."
+- s9: bỏ danh sách nhóm được miễn (1 nguồn), thay bằng "một số nhóm vẫn được miễn lệ phí theo quy định riêng"; s11 vẫn khuyên hỏi Công an cấp xã.
+- Hình: vxCompare mở đầu và vxBars không có cột 25.000/35.000.
 
 ## Lời đọc
 Xem `script.json` (op1, op2, s1–s11, out).
 
-## Cảnh dự kiến (7 kiểu; mở đầu bằng `vxCompare`, KHÁC `vxQA` của TT92 và QD50)
+## Cảnh đã dựng (scenes.js; mở đầu `vxCompare`, khác `vxBig` của tập thuốc lá)
+vxCompare (op1) · badge 4 dòng (op2) · ô văn bản TT 64/2025, ban hành 30/6/2025 (s1) · vxTimeline (s2) · sơ đồ ô cấp đổi/cấp lại (s3) · vxBars 30.000/50.000/70.000 (s4–s5) · photoCard + ô NQ → TT 117/2026 (s6) · vxSteps điều kiện (s7) · ô 15/8/2026 → 28/02/2027 + stamp (s8) · vxQA (s9) · vxTodo (s10–s11) · vxDisclaimer (out).
+
+### Cảnh dự kiến ban đầu (13/12, đã thay bằng mục trên)
 - op1: `vxCompare` (['NĂM 2026','Cấp đổi: 25.000đ','Cấp lại: 35.000đ'], ['TỪ 01/01/2027','Cấp đổi: 50.000đ','Cấp lại: 70.000đ']), gạch đỏ "−50%".
 - op2: tiêu đề + `badge` 4 dòng (Văn bản → Mức gốc → Ai được miễn → Bạn nên làm gì).
 - s1–s2: `vxTimeline` (01/7/2025 bắt đầu giảm 50% | 31/12/2026 hết giảm | 01/01/2027 về mức gốc TT 73/2024). Thẻ "TT 64/2025/TT-BTC → TT gốc 73/2024/TT-BTC".
@@ -28,13 +33,17 @@ Xem `script.json` (op1, op2, s1–s11, out).
 | Giảm 50% áp dụng cả nộp trực tuyến | — | [1] | Trung bình (1 chính thức qua tóm tắt); lời nói "trực tiếp lẫn trực tuyến" |
 | TT 73/2024 là thông tư gốc | — | [7][8][9] | 2+ chính thức |
 | Mức gốc 30.000 (CCCD→thẻ căn cước) / 50.000 (cấp đổi) / 70.000 (cấp lại) | — | [7][8][9] | 2+ chính thức |
-| Mức khi giảm 25.000 / 35.000 | phép tính 50% | suy ra từ [1]+[7] | Trung bình: là phép tính; CHƯA rõ khoản 30.000 có trong biểu giảm của TT 64 không, nên lời không nêu "15.000" |
+| Mức khi giảm 25.000 / 35.000 | phép tính 50% | suy ra từ [1]+[7] | Phép tính, KHÔNG đưa lên lời/hình (25/12: lời nói "một nửa mức gốc", "gấp đôi so với 2026") |
 | Cấp đổi / cấp lại là gì | thẻ hết hạn, hỏng, đổi thông tin / mất thẻ | Luật Căn cước Điều 24 (kiến thức nền) | Trung bình, diễn giải chung |
 | TT 117/2026 + NQ 66.22/2026/NQ-CP: miễn lệ phí cấp đổi, cấp lại cho công dân có định danh mức 2, tích hợp giấy tờ, nộp trực tuyến | — | [10][11][12][13][14] | 2+ chính thức |
 | Thời gian miễn | 15/8/2026 – 28/02/2027; từ 01/3/2027 theo thông tư gốc | [10][11][12] | 2+ chính thức |
-| Nhóm được miễn theo TT 73/2024 (trẻ em, người cao tuổi, người khuyết tật, người có công) | — | [8] (qua tóm tắt) | YẾU: 1 nguồn, danh sách có thể dài hơn (dân tộc thiểu số xã đặc biệt khó khăn, xã biên giới, hộ nghèo…) |
+| Nhóm được miễn theo TT 73/2024 | — | [8] (qua tóm tắt) | YẾU: 1 nguồn → lời chỉ nói "một số nhóm vẫn được miễn theo quy định riêng", không liệt kê |
+| Ngày ban hành TT 64/2025 | 30/6/2025 | [20][21] | 2 nguồn (cổng Sở VHTTDL Đồng Nai, Thư viện Pháp luật) |
 
 ## Chỗ cần chủ kênh lưu ý
+- **Thời lượng 2 phút 46 giây**, dài hơn khung 120–145 giây gợi ý (lời 2.544 ký tự, trong giới hạn được giao).
+- "Gấp đôi so với năm 2026" đúng với cấp đổi, cấp lại (mức giảm 50%); khoản đổi CCCD sang thẻ căn cước 30.000đ chưa rõ có trong biểu giảm TT 64, lời không nói.
+- Ảnh điện thoại (Unsplash) chỉ là minh họa, không phải ứng dụng VNeID.
 - **Chưa đọc toàn văn** TT 64/2025, TT 73/2024, TT 117/2026 (WebFetch bị chặn); số liệu lấy qua tóm tắt tìm kiếm của các trang chính thức. Trước khi thu giọng nên mở [1] và [10] đối chiếu: biểu giảm của TT 64 có gồm khoản "đổi CCCD sang thẻ căn cước 30.000đ" không; điều kiện "tích hợp giấy tờ" cụ thể (báo nêu 5 loại nhưng liệt kê không khớp, lời chỉ nói chung).
 - **Chưa thấy văn bản gia hạn** mức giảm 50% sang 2027 (tìm đến 13/12/2026). Nếu Bộ Tài chính ban hành thông tư gia hạn trước khi đăng thì phải viết lại cả tập.
 - **s9 danh sách nhóm được miễn** chỉ 1 nguồn chính thức qua tóm tắt: nếu không kiểm được, rút thành "một số nhóm theo quy định vẫn được miễn lệ phí".
