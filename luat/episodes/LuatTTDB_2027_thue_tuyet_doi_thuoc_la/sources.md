@@ -18,4 +18,6 @@
 13. LuatVietnam (tiếng Anh), "Law on Excise Tax No. 66/2025/QH15": https://english.luatvietnam.vn/thue/law-on-excise-tax-law-no-66-2025-qh15-405694-d1.html
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng: vẽ bao thuốc, đồng tiền bằng `icon()`; nếu dùng Unsplash thì 1 lượt "cigarette pack" / "tobacco tax" (không rõ mặt người, không nhãn hiệu rõ).
+- `img/stick.jpg`: Andres Siimon, Unsplash: https://unsplash.com/photos/white-cigarette-stick-on-white-wall-ryBnRg4c3L0
+- `img/table.jpg`: Haim Charbit, Unsplash: https://unsplash.com/photos/a-group-of-cigarettes-sitting-on-top-of-a-wooden-table-KThe9Aw7IFk
+(1 lượt tìm "cigarettes"; bỏ ảnh tủ bao thuốc vì lộ nhãn hiệu.)
