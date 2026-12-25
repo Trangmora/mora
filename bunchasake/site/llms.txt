@@ -34,6 +34,7 @@ Bunchasake runs on its own system: social media posts every day across several p
 - [AI automation for restaurants](https://bunchasake.com/social-media-automation-for-restaurants/): Social media automation for restaurants: an AI assistant, a 30-day calendar, drafts you approve, scheduled posts and inbox replies. Your team runs it.
 
 ## Guides
+- [Wendy's: from roasting on social media to AI taking orders at the drive-thru](https://bunchasake.com/blog/wendys-brand-story/): Wendy's built one of the most recognisable brand voices on social media, then tested generative AI with Google Cloud to take drive-thru orders.
 - [Stitch Fix: a fashion brand where algorithms suggest and people decide](https://bunchasake.com/blog/stitch-fix-brand-story/): Stitch Fix built a fashion business on algorithms plus human stylists, then used generative AI to write product descriptions with experts in the loop. Lessons.
 - [Chipotle: how a burrito chain turned chat, app and rewards into a sales channel](https://bunchasake.com/blog/chipotle-brand-story/): Chipotle let customers order burritos by chatting with a Messenger bot called Pepper, and built a digital business worth over a third of sales.
 - [L'Oréal: how the world's largest beauty group turned AI into a beauty advisor](https://bunchasake.com/blog/loreal-brand-story/): L'Oréal bought AR company ModiFace in 2018, then built Beauty Genius, an AI beauty assistant on web and WhatsApp. How it works and lessons for beauty brands.
