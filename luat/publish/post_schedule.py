@@ -27,8 +27,17 @@ if a[0] == 'reflow':
     d0 = datetime.date.fromisoformat(a[a.index('--from') + 1]) if '--from' in a else datetime.datetime.now(VN).date() + datetime.timedelta(days=1)
     plan = json.load(open(S)); start = datetime.datetime.combine(d0, datetime.time(0), VN)
     pend = sorted([p for p in plan if datetime.datetime.fromisoformat(p['at']) >= start], key=lambda p: (vn_date(p), not p.get('trend'), p['at']))
-    for i, p in enumerate(pend):
-        d = d0 + datetime.timedelta(days=i); at = f"{d}T{SLOT}:00+07:00"
+    # Video "trend" giữ đúng ngày của nó (ngày gắn với tin); video thường lấp các ngày còn trống theo thứ tự.
+    pinned = {}
+    for p in pend:
+        if p.get('trend') and vn_date(p) not in pinned: pinned[vn_date(p)] = p
+    order, d, rest = [], d0, [p for p in pend if p not in pinned.values()]
+    while rest or any(k >= d for k in pinned):
+        if d in pinned: order.append((d, pinned[d]))
+        elif rest: order.append((d, rest.pop(0)))
+        d += datetime.timedelta(days=1)
+    for d, p in order:
+        at = f"{d}T{SLOT}:00+07:00"
         if p['at'] == at: continue
         if p['post_id']:
             r = sp.run(['curl', '-s', '-m', '60', '-X', 'PATCH', f"https://www.morapost.com/api/v1/posts/{p['post_id']}", '-H', 'Content-Type: application/json',

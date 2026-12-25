@@ -23,4 +23,7 @@
 18. Nghị định 07/2021/NĐ-CP (chuẩn nghèo 2022–2025: 1,5 triệu nông thôn, 2 triệu thành thị): kiến thức nền, đối chiếu trên vbpl.vn.
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng: vẽ ngôi nhà, ví tiền, 6 biểu tượng dịch vụ (việc làm, y tế, giáo dục, nhà, giọt nước, điện thoại) bằng `icon()`; hoặc 1 lượt Unsplash "vietnam rural house" / "vietnam village" (không rõ mặt người).
+- `img/field.jpg`: Hanh Quynh, Unsplash, "A field with a house in the middle of it": https://unsplash.com/photos/a-field-with-a-house-in-the-middle-of-it-u4TgwlU95GA
+- `img/stilt.jpg`: Tuan Nguyen, Unsplash, "Traditional stilt house nestled among lush green mountains": https://unsplash.com/photos/traditional-stilt-house-nestled-among-lush-green-mountains-2qxPRmAm1mc
+- `img/village.jpg` (tải về, không dùng): Brandy Urstadt, Unsplash: https://unsplash.com/photos/green-terraced-hills-with-small-village-and-mountains-jOqDcg7WhHY
+- 6 biểu tượng dịch vụ vẽ bằng code.

@@ -1,4 +1,5 @@
-{"title": "Chuẩn hộ nghèo 2027: thu nhập 2,2 triệu nông thôn, 2,8 triệu đô thị | Nghị định 351/2025",
+{
+ "title": "Chuẩn hộ nghèo 2027: thu nhập 2,2 triệu nông thôn, 2,8 triệu đô thị | Nghị định 351/2025",
  "intro": "Từ 1/1/2027, hộ nghèo, hộ cận nghèo được xác định theo chuẩn nghèo đa chiều mới tại Nghị định 351/2025/NĐ-CP: thu nhập bình quân 2,2 triệu đồng/người/tháng ở nông thôn, 2,8 triệu ở đô thị, kèm 12 chỉ số thiếu hụt dịch vụ xã hội cơ bản. Video giải thích ai là hộ nghèo, hộ cận nghèo và bạn nên làm gì.",
  "van_ban": "Nghị định 351/2025/NĐ-CP của Chính phủ quy định chuẩn nghèo đa chiều quốc gia giai đoạn 2026–2030",
  "moc": "Ban hành: 30/12/2025 · Hiệu lực: 15/02/2026 · Chuẩn mới áp dụng: 01/01/2027 (chuẩn cũ dùng đến hết 31/12/2026)",
@@ -8,8 +9,19 @@
   "Hộ nghèo đô thị: thu nhập bình quân ≤ 2,8 triệu đồng/người/tháng và thiếu hụt từ 3 chỉ số trở lên",
   "Hộ cận nghèo: cùng ngưỡng thu nhập nhưng thiếu hụt dưới 3 chỉ số",
   "6 dịch vụ xã hội cơ bản, 12 chỉ số: việc làm, y tế, giáo dục, nhà ở, nước sinh hoạt và vệ sinh, thông tin",
-  "So với chuẩn cũ (1,5 và 2 triệu đồng): tăng 700.000đ ở nông thôn, 800.000đ ở đô thị",
-  "Địa phương được quy định chuẩn cao hơn, ví dụ Hà Nội 3 triệu (nông thôn) và 3,5 triệu (đô thị)",
+  "Ngưỡng thu nhập mới cao hơn chuẩn giai đoạn trước; địa phương có điều kiện được quy định chuẩn cao hơn",
   "Kết quả rà soát năm 2026 là căn cứ thực hiện chính sách giảm nghèo từ 1/1/2027"
  ],
- "tags": ["chuẩn nghèo 2027", "chuẩn hộ nghèo mới", "Nghị định 351/2025/NĐ-CP", "hộ nghèo 2027", "hộ cận nghèo 2027", "chuẩn nghèo đa chiều 2026-2030", "thu nhập hộ nghèo nông thôn", "thu nhập hộ nghèo thành thị", "rà soát hộ nghèo", "chuẩn hộ nghèo Hà Nội 2027", "chính sách hộ nghèo"]}
+ "tags": [
+  "chuẩn nghèo 2027",
+  "chuẩn hộ nghèo mới",
+  "Nghị định 351/2025/NĐ-CP",
+  "hộ nghèo 2027",
+  "hộ cận nghèo 2027",
+  "chuẩn nghèo đa chiều 2026-2030",
+  "thu nhập hộ nghèo nông thôn",
+  "thu nhập hộ nghèo thành thị",
+  "rà soát hộ nghèo",
+  "chính sách hộ nghèo"
+ ]
+}
