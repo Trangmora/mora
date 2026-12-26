@@ -18,4 +18,5 @@
 13. Công đoàn Việt Nam, "Tăng mức đóng BHXH tự nguyện tối thiểu từ ngày 1.1.2027": https://congdoanvietnam.vn/thoi-su/tang-muc-dong-bhxh-tu-nguyen-toi-thieu-tu-ngay-112027-50104.tld
 
 ## Ảnh
-Chưa tìm (chờ giọng). Gợi ý từ khóa Unsplash: "farmer vietnam", "street vendor", "savings coins".
+- `img/farmer.jpg`: Daniel Klein, Unsplash, "man in wicker conical hat raking on grassy field": https://unsplash.com/photos/Ujcwgj1xdbA (không thấy mặt)
+- `img/bike.jpg`: Giau Tran, Unsplash, "man riding bike on pathway in the middle of plant field": https://unsplash.com/photos/dYtFsC7OldA (người ở xa, quay lưng)
