@@ -23,4 +23,5 @@
 18. Dân trí, "Kịp thời tháo gỡ vướng mắc về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng": https://dantri.com.vn/kinh-doanh/kip-thoi-thao-go-vuong-mac-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-20261218172814806.htm
 
 ## Ảnh
-Chưa tìm ảnh (tập chờ giọng). Khi dựng: tối đa 3 lượt Unsplash (cửa hàng đóng cửa, giấy tờ thuế, điện thoại tra cứu; không rõ mặt người); ghi tác giả tại đây.
+- `img/shop.jpg`: Robinson Greig, "black roll up door closed", Unsplash: https://unsplash.com/photos/black-roll-up-door-closed-7UeTi7x6DOs
+- `img/shutters.jpg`: Pawel Czerwinski, "three closed roller shutters", Unsplash: https://unsplash.com/photos/three-closed-roller-shutters-LBwVPZtTDyM

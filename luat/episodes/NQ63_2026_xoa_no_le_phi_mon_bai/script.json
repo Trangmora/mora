@@ -1,16 +1,15 @@
 {
 "vi": [
-["op1", "Hơn hai triệu năm trăm nghìn người nộp thuế đã ngừng kinh doanh nhưng chưa đóng mã số thuế có thể được xóa nợ lệ phí môn bài, mà không cần làm hồ sơ."],
+["op1", "Hơn hai triệu rưỡi người nộp thuế đã ngừng kinh doanh nhưng chưa đóng mã số thuế có thể được xóa nợ lệ phí môn bài, mà không cần làm hồ sơ."],
 ["op2", "Video này giải thích: văn bản nào quy định, ai thuộc diện, khoản nào được xóa, khoản nào có điều kiện, và bạn nên làm gì."],
 ["s1", "Căn cứ là Nghị quyết số sáu mươi ba năm 2026 của Quốc hội về xử lý nợ lệ phí môn bài và tiền chậm nộp. Quốc hội thông qua ngày hai mươi mốt tháng mười một năm 2026. Nghị quyết có hiệu lực ngay ngày đó, đến hết ngày ba mươi tháng sáu năm 2028."],
 ["s2", "Lệ phí môn bài là khoản nộp hằng năm khi đang kinh doanh. Tiền chậm nộp là khoản tính thêm khi nộp thuế trễ hạn. Nhiều người nghỉ kinh doanh từ lâu nhưng chưa đóng mã số thuế, nên vẫn bị ghi nợ."],
 ["s3", "Ai thuộc diện? Là người nộp thuế mà đến hết ngày hai mươi ba tháng mười năm 2026 ở trạng thái không ba, tức đã ngừng hoạt động nhưng chưa chấm dứt mã số thuế, hoặc trạng thái không sáu, tức không hoạt động tại địa chỉ đã đăng ký."],
-["s4", "Theo Bộ Tài chính, tại mốc đó cả nước có hơn hai triệu năm trăm nghìn người nộp thuế ở hai trạng thái này, gồm cả doanh nghiệp và hộ kinh doanh."],
-["s5", "Điểm thứ nhất: cơ quan thuế rà soát các khoản lệ phí môn bài phát sinh trước năm 2026 còn nợ, cùng tiền chậm nộp của các khoản đó, rồi xóa."],
+["s4", "Theo Bộ Tài chính, tại mốc đó cả nước có hơn hai triệu rưỡi người nộp thuế ở hai trạng thái này, gồm cả doanh nghiệp và hộ kinh doanh."],
+["s5", "Điểm thứ nhất: theo nghị quyết, cơ quan thuế rà soát các khoản lệ phí môn bài phát sinh trước năm 2026 còn nợ, cùng tiền chậm nộp của các khoản đó, rồi xóa."],
 ["s6", "Người nộp thuế không phải lập hồ sơ. Cơ quan thuế dùng dữ liệu trên hệ thống quản lý thuế để xác định số tiền, công khai kết quả trên trang điện tử và gửi thông báo qua tài khoản thuế điện tử, nếu có."],
 ["s7", "Điểm thứ hai: tiền chậm nộp của các khoản thuế khác cũng được xóa, nhưng có điều kiện. Phải nộp đủ tiền thuế nợ gốc, tiền phạt nếu có, và nộp hồ sơ khôi phục hoặc chấm dứt mã số thuế, chậm nhất hết ngày ba mươi tháng sáu năm 2028."],
 ["s8", "Không được xóa tiền chậm nộp nếu có hành vi trốn thuế, gian lận, dùng hóa đơn không hợp pháp, hoặc vẫn kinh doanh trong thời gian ở hai trạng thái trên, trừ khi chỉ thanh lý tài sản còn lại và đã nộp đủ thuế."],
-["s9", "Về tạm hoãn xuất cảnh vì nợ thuế: theo báo chí giữa tháng mười hai năm 2026, Chính phủ giao Bộ Tài chính nghiên cứu tạm dừng biện pháp này trong thời gian thực hiện Nghị quyết. Đây mới là chỉ đạo nghiên cứu."],
 ["s10", "Bạn nên làm gì? Một: nếu từng kinh doanh rồi nghỉ, hãy tra cứu trạng thái mã số thuế và số nợ trên ứng dụng thuế điện tử hoặc hỏi cơ quan thuế. Hai: theo dõi thông báo xóa nợ của cơ quan thuế."],
 ["s11", "Ba: nếu còn nợ thuế gốc, hãy nộp đủ và làm hồ sơ khôi phục hoặc đóng mã số thuế trước ba mươi tháng sáu năm 2028. Bốn: thuộc diện mà chưa được xóa thì liên hệ cơ quan thuế."],
 ["out", "Nội dung chỉ mang tính thông tin, không phải tư vấn pháp lý. Hãy kiểm tra văn bản gốc."]
