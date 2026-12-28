@@ -19,4 +19,5 @@
 14. LuatVietnam, "Nghị định 434/2026/NĐ-CP sửa đổi bổ sung 06 nghị định quân sự" (trang văn bản): https://luatvietnam.vn/an-ninh-quoc-gia/nghi-dinh-434-2026-nd-cp-sua-doi-bo-sung-06-nghi-dinh-quan-su-459558-d1.html
 
 ## Ảnh
-Chưa tải ảnh. Khi dựng: vẽ bằng `icon()` (giấy tờ, ngôi nhà, mũi tên chuyển, lịch, điện thoại/máy tính), hoặc 1 lượt Unsplash "luggage bus station" / "moving boxes" (không rõ mặt người, không dùng ảnh quân nhân).
+- `img/pack.jpg`: Surface, Unsplash, https://unsplash.com/photos/an-overhead-view-of-a-person-packing-a-suitcase-C-o9HNzQ_rA (chụp từ trên, không thấy mặt)
+- Các hình còn lại vẽ bằng `icon()` (ngôi nhà, cửa hàng).
