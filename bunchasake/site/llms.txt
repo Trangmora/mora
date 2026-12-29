@@ -34,6 +34,7 @@ Bunchasake runs on its own system: social media posts every day across several p
 - [AI automation for restaurants](https://bunchasake.com/social-media-automation-for-restaurants/): Social media automation for restaurants: an AI assistant, a 30-day calendar, drafts you approve, scheduled posts and inbox replies. Your team runs it.
 
 ## Guides
+- [Ulta Beauty: how a beauty retailer used try-on tech and loyalty data to know each customer](https://bunchasake.com/blog/ulta-beauty-brand-story/): Ulta Beauty built GLAMlab virtual try-on and a loyalty program with tens of millions of members, then added generative AI for hair. Lessons for beauty brands.
 - [Nike: how the sportswear giant bought data and AI to get closer to customers](https://bunchasake.com/blog/nike-brand-story/): Between 2018 and 2019 Nike bought data analytics, computer vision and AI companies, then launched Nike Fit to scan feet by phone. How it works and lessons.
 - [Wendy's: from roasting on social media to AI taking orders at the drive-thru](https://bunchasake.com/blog/wendys-brand-story/): Wendy's built one of the most recognisable brand voices on social media, then tested generative AI with Google Cloud to take drive-thru orders.
 - [Stitch Fix: a fashion brand where algorithms suggest and people decide](https://bunchasake.com/blog/stitch-fix-brand-story/): Stitch Fix built a fashion business on algorithms plus human stylists, then used generative AI to write product descriptions with experts in the loop. Lessons.
