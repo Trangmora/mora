@@ -677,5 +677,12 @@
   "photo": "https://unsplash.com/photos/vegetable-salad-in-gray-bowl-AiHJiRCwB3w?utm_source=bunchasake&utm_medium=referral",
   "id": "AiHJiRCwB3w",
   "alt": "Vegetable salad in gray bowl"
+ },
+ "taco-bell-brand-story": {
+  "user": "Robby McCullough",
+  "link": "https://unsplash.com/@mybbor",
+  "photo": "https://unsplash.com/photos/three-tacos-with-meat-lettuce-and-sauce-on-a-white-plate-oDC_9Uq1los?utm_source=bunchasake&utm_medium=referral",
+  "id": "oDC_9Uq1los",
+  "alt": "Three tacos with meat, lettuce, and sauce on a white plate"
  }
 }
