@@ -34,6 +34,7 @@ Bunchasake runs on its own system: social media posts every day across several p
 - [AI automation for restaurants](https://bunchasake.com/social-media-automation-for-restaurants/): Social media automation for restaurants: an AI assistant, a 30-day calendar, drafts you approve, scheduled posts and inbox replies. Your team runs it.
 
 ## Guides
+- [Uniqlo: how a Japanese clothing chain made customer feedback the start of every product](https://bunchasake.com/blog/uniqlo-brand-story/): Uniqlo's Ariake Project uses data and AI, with partners like Google, to turn millions of customer opinions into products and plans. Lessons for fashion brands.
 - [Taco Bell: ten years of using conversation as a way to order food](https://bunchasake.com/blog/taco-bell-brand-story/): Taco Bell tested ordering by chatbot on Slack in 2016, then rolled out voice AI to hundreds of drive-thrus. How it works and lessons for restaurant chains.
 - [Sweetgreen: how a salad chain made its app and customer data the heart of the business](https://bunchasake.com/blog/sweetgreen-brand-story/): Sweetgreen gets about two-thirds of revenue from digital orders, uses SG Rewards to know its customers and automates salads with Infinite Kitchen. Lessons.
 - [Ulta Beauty: how a beauty retailer used try-on tech and loyalty data to know each customer](https://bunchasake.com/blog/ulta-beauty-brand-story/): Ulta Beauty built GLAMlab virtual try-on and a loyalty program with tens of millions of members, then added generative AI for hair. Lessons for beauty brands.
